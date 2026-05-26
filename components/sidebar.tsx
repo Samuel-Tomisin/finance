@@ -119,7 +119,8 @@ function SidebarContent({ onClose }: { onClose?: () => void }) {
           </div>
 
           {/* Button */}
-          <button className="w-full bg-white text-gray-900 text-xs font-semibold py-2.5 rounded-xl hover:bg-gray-100 active:bg-gray-200 transition-colors duration-150">
+          <button className="w-full bg-white text-gray-900 text-xs font-semibold py-2.5 rounded-xl hover:bg-gray-100 
+          active:bg-gray-200 transition-colors cursor-pointer duration-150">
             Upgrade Now
           </button>
         </div>
